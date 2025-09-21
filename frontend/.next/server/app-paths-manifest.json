@@ -1,7 +1,0 @@
-{
-  "/careers/page": "app/careers/page.js",
-  "/contact/page": "app/contact/page.js",
-  "/faq/page": "app/faq/page.js",
-  "/page": "app/page.js",
-  "/services/page": "app/services/page.js"
-}
