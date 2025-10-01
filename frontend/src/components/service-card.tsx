@@ -1,14 +1,22 @@
-import { cn } from '@/lib/utils'
 
 
-export default function ServiceCard({ title, desc, icon, className }: { title: string, desc: string, icon?: React.ReactNode, className?: string }) {
-return (
-<div className={cn('group rounded-2xl border border-slate-200 p-5 shadow-soft transition hover:-translate-y-0.5 hover:shadow-lg', className)}>
-<div className="mb-3 flex h-10 w-10 items-center justify-center rounded-xl bg-brand-100 text-brand-700">
-{icon}
-</div>
-<h3 className="text-lg font-semibold">{title}</h3>
-<p className="mt-1 text-sm text-slate-600">{desc}</p>
-</div>
-)
+type ServiceCardProps = {
+  title: string;
+  desc: string;
+  icon: React.ReactNode;
+};
+
+export default function ServiceCard({ title, desc, icon }: ServiceCardProps) {
+  return (
+    <div className="group rounded-xl bg-slate-900 p-6 shadow-md transition hover:shadow-lg hover:-translate-y-1 border border-slate-800">
+      <div className="mb-4 inline-flex h-12 w-12 items-center justify-center rounded-lg bg-gradient-to-r from-fuchsia-600 to-purple-600 text-white shadow-md">
+        {icon}
+      </div>
+      <h3 className="text-lg font-semibold text-white group-hover:text-fuchsia-400 transition">
+        {title}
+      </h3>
+      <p className="mt-2 text-slate-400">{desc}</p>
+    </div>
+  );
 }
+
